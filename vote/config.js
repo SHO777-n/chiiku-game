@@ -9,7 +9,7 @@ window.VOTE_API_URL = "";
 
 // 候補者(順番もこのとおりに表示されます)
 // ※ ここを変えたら apps-script.gs の CANDIDATES も同じに変えてください。
-window.VOTE_CANDIDATES = ["野口", "八幡", "武藤", "小川"];
+window.VOTE_CANDIDATES = ["野口", "八幡", "武藤", "小川", "ゲスト"];
 
 // 画面上部に出るタイトル
 window.VOTE_TITLE = "だれに投票する?";

@@ -16,7 +16,7 @@
  */
 
 var SHEET_NAME = 'votes';
-var CANDIDATES = ['野口', '八幡', '武藤', '小川']; // config.js と同じにする
+var CANDIDATES = ['野口', '八幡', '武藤', '小川', 'ゲスト']; // config.js と同じにする
 
 function sheet_() {
   var ss = SpreadsheetApp.getActiveSpreadsheet();
